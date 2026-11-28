@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise Cloud Service Catalog</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: white;
+            text-align: center;
+        }
+
+        header {
+            background: #1e293b;
+            padding: 22px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 70px auto;
+            padding: 25px;
+        }
+
+        h1 {
+            font-size: 40px;
+        }
+
+        p {
+            color: #cbd5e1;
+            line-height: 1.6;
+        }
+
+        .subtitle {
+            color: #60a5fa;
+            letter-spacing: 3px;
+            font-size: 14px;
+        }
+
+        .student {
+            background: #1e293b;
+            padding: 20px;
+            border-radius: 12px;
+            margin: 30px 0;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        button {
+            padding: 18px 30px;
+            border: none;
+            border-radius: 8px;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .services {
+            background: #2563eb;
+        }
+
+        .status {
+            background: #059669;
+        }
+
+        button:hover {
+            opacity: 0.8;
+        }
+
+        footer {
+            padding: 25px;
+            color: #94a3b8;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>☁ CloudCatalog</header>
+
+    <main>
+        <p class="subtitle">ENTERPRISE CLOUD PLATFORM</p>
+
+        <h1>Enterprise Cloud Service Catalog</h1>
+
+        <p>
+            Explore cloud computing services and monitor
+            system health through our REST API endpoints.
+        </p>
+
+        <div class="student">
+            <h2>Suhas</h2>
+            <p>Roll Number: 2648061</p>
+        </div>
+
+        <div class="buttons">
+            <button class="services"
+                onclick="window.location.href='/api/services'">
+                View Cloud Services
+            </button>
+
+            <button class="status"
+                onclick="window.location.href='/api/status'">
+                View System Status
+            </button>
+        </div>
+    </main>
+
+    <footer>
+        Powered by Node.js | Express.js | Vercel
+    </footer>
+
+</body>
+</html>
