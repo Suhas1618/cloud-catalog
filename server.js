@@ -1,13 +1,19 @@
 
 const express = require('express');
+const path = require('path');
 
 const app = express();
 const PORT = process.env.PORT || 8080;
 
-// Serve the HTML page
+// Serve static frontend files
 app.use(express.static('public'));
 
-// Cloud services endpoint
+// Serve landing page
+app.get('/', (req, res) => {
+    res.sendFile(path.join(__dirname, 'public', 'index.html'));
+});
+
+// Cloud services API
 app.get('/api/services', (req, res) => {
     res.json([
         {
@@ -37,7 +43,7 @@ app.get('/api/services', (req, res) => {
     ]);
 });
 
-// System status endpoint
+// System status API
 app.get('/api/status', (req, res) => {
     res.json({
         status: "Operational",
@@ -45,6 +51,7 @@ app.get('/api/status', (req, res) => {
         environment: "Cloud PaaS"
     });
 });
+
 // Start the local server
 if (require.main === module) {
     app.listen(PORT, () => {
@@ -52,5 +59,5 @@ if (require.main === module) {
     });
 }
 
-// Export for Vercel deployment
+// Export application for Vercel
 module.exports = app;
